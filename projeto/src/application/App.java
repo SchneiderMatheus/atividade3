@@ -17,7 +17,6 @@ public class App {
         System.out.print("\nArea : ");
         System.out.println(rectangle);
 
-        
         sc.close();
     }
 }
